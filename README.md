@@ -71,7 +71,7 @@ This project is a responsive website developed using the Laravel framework. It i
 2. **Clone the Repository:**
    - Clone the project repository to your local machine:
      ```bash
-     git clone https://github.com/massinNiss/TDIA-Service.git
+     git clone https://github.com/assabbar/Eservice-Application.git
      ```
 
 3. **Configure the Environment:**
